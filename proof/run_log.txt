@@ -1,0 +1,10 @@
+GPU Image Processing Run Log
+========================================
+Device: Tesla T4
+GPU enabled: True
+Total images: 1797
+Batch size: 256
+Elapsed seconds: 1.462981
+Images/second: 1228.31
+Operation: Gaussian blur + Sobel edge magnitude
+Dataset: sklearn.datasets.load_digits

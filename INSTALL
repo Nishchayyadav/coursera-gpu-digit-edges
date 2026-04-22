@@ -1,0 +1,24 @@
+Project-1 Installation Instructions
+===================================
+
+Overview
+--------
+This project uses PyTorch CUDA operations for GPU image processing.
+A CUDA-enabled environment is required for assignment proof.
+
+Linux / Kaggle
+--------------
+1) Ensure Python 3.10+ is available.
+2) Install dependencies:
+   pip install -r requirements.txt
+3) Run the project:
+   python3 src/process_digits_gpu.py --output-dir proof --batch-size 256 --max-images 1797
+
+macOS / Windows (No NVIDIA GPU)
+--------------------------------
+You may run in debug mode (CPU) for code verification only:
+   python3 src/process_digits_gpu.py --allow-cpu --output-dir proof
+
+Important
+---------
+CPU debug runs are not valid as final assignment proof. Submit artifacts from a GPU run.
